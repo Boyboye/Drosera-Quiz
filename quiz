@@ -1,0 +1,21 @@
+# go to your project folder
+cd drosera-quiz
+
+# initialize git if not already
+git init
+
+# add all files
+git add .
+
+# commit changes
+git commit -m "initial drosera quiz commit"
+
+# create a new github repo from github.com → "New" repo
+# copy the remote url (https://github.com/username/drosera-quiz.git)
+
+# link your local folder to github
+git remote add origin https://github.com/username/drosera-quiz.git
+
+# push code to github
+git branch -M main
+git push -u origin main
